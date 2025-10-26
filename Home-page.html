@@ -1,0 +1,1512 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&display=swap"
+        rel="stylesheet">
+    <link rel="stylesheet" href="/Home-page.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
+    <script src="https://cdn.jsdelivr.net/npm/@popperjs/core@2.9.2/dist/umd/popper.min.js"
+        integrity="sha384-IQsoLXl5PILFhosVNubq5LC7Qb9DXgDA9i+tQ8Zj3iwWAwPtgFTxbJ8NT4GN1R8p"
+        crossorigin="anonymous"></script>
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.0.2/dist/js/bootstrap.min.js"
+        integrity="sha384-cVKIPhGWiC2Al4u+LWgxfKTRIcfu0JTxR+EQDz/bgldoEyl4H0zUF0QKbrJ0EcQF"
+        crossorigin="anonymous"></script>
+</head>
+
+<body>
+    <header class="header">
+        <div class="header_flex">
+            <div class="align">
+                <div>
+                    <img src="https://static-assets-web.flixcart.com/batman-returns/batman-returns/p/images/fkheaderlogo_exploreplus-44005d.svg"
+                        class="img_css">
+                </div>
+                <div class="search-container">
+                    <form class="search-form">
+                        <div class="search-box">
+                            <button type="button" class="search-btn" title="Search for Products, Brands and More">
+                                <svg width="20" height="20" viewBox="0 0 24 24" fill="none">
+                                    <title>Search Icon</title>
+                                    <path
+                                        d="M10.5 18C14.64 18 18 14.64 18 10.5C18 6.36 14.64 3 10.5 3C6.36 3 3 6.36 3 10.5C3 14.64 6.36 18 10.5 18Z"
+                                        stroke="#717478" stroke-width="1.4" stroke-linecap="round"
+                                        stroke-linejoin="round" />
+                                    <path d="M16 16L21 21" stroke="#717478" stroke-width="1.4" stroke-linecap="round"
+                                        stroke-linejoin="round" />
+                                </svg>
+                            </button>
+                            <div class="search-input-wrapper">
+                                <input type="text" name="q" class="search-input"
+                                    placeholder="Search for Products, Brands and More" autocomplete="off">
+                            </div>
+                            <input type="hidden" name="otracker" value="search">
+                            <input type="hidden" name="otracker1" value="search">
+                            <input type="hidden" name="marketplace" value="FLIPKART">
+                            <input type="hidden" name="as-show" value="on">
+                            <input type="hidden" name="as" value="off">
+                        </div>
+                    </form>
+                </div>
+            </div>
+            <div class="option_flex">
+                <div class="position menu_hover">
+                    <div class="flex_css">
+                        <a class="align_cls" title="Login" aria-haspopup="true"><img class="img"
+                                src="https://static-assets-web.flixcart.com/batman-returns/batman-returns/p/images/profile-52e0dc.svg"
+                                alt="Login" width="24" height="24"><span class="">Login</span>
+                        </a><img class="img Chevron"
+                            src="data:image/svg+xml;base64,PHN2ZyB3aWR0aD0iMTQiIGhlaWdodD0iMTEiIHZpZXdCb3g9IjAgMCAxNCAxMSIgZmlsbD0ibm9uZSIgeG1sbnM9Imh0dHA6Ly93d3cudzMub3JnLzIwMDAvc3ZnIj4KPGcgZmlsdGVyPSJ1cmwoI2ZpbHRlcjBfZF80OTc0Xzc1OTY5KSI+CjxwYXRoIGQ9Ik0zIDJMNyA2TDExIDIiIHN0cm9rZT0iIzExMTExMiIgc3Ryb2tlLXdpZHRoPSIxLjUiIHN0cm9rZS1saW5lY2FwPSJyb3VuZCIvPgo8L2c+CjxkZWZzPgo8ZmlsdGVyIGlkPSJmaWx0ZXIwX2RfNDk3NF83NTk2OSIgeD0iMC4yNSIgeT0iMC4yNSIgd2lkdGg9IjEzLjUiIGhlaWdodD0iOS44MTI1IiBmaWx0ZXJVbml0cz0idXNlclNwYWNlT25Vc2UiIGNvbG9yLWludGVycG9sYXRpb24tZmlsdGVycz0ic1JHQiI+CjxmZUZsb29kIGZsb29kLW9wYWNpdHk9IjAiIHJlc3VsdD0iQmFja2dyb3VuZEltYWdlRml4Ii8+CjxmZUNvbG9yTWF0cml4IGluPSJTb3VyY2VBbHBoYSIgdHlwZT0ibWF0cml4IiB2YWx1ZXM9IjAgMCAwIDAgMCAwIDAgMCAwIDAgMCAwIDAgMCAwIDAgMCAwIDEyNyAwIiByZXN1bHQ9ImhhcmRBbHBoYSIvPgo8ZmVPZmZzZXQgZHk9IjEiLz4KPGZlR2F1c3NpYW5CbHVyIHN0ZERldmlhdGlvbj0iMSIvPgo8ZmVDb2xvck1hdHJpeCB0eXBlPSJtYXRyaXgiIHZhbHVlcz0iMCAwIDAgMCAwIDAgMCAwIDAgMCAwIDAgMCAwIDAgMCAwIDAgMC4xNiAwIi8+CjxmZUJsZW5kIG1vZGU9Im5vcm1hbCIgaW4yPSJCYWNrZ3JvdW5kSW1hZ2VGaXgiIHJlc3VsdD0iZWZmZWN0MV9kcm9wU2hhZG93XzQ5NzRfNzU5NjkiLz4KPGZlQmxlbmQgbW9kZT0ibm9ybWFsIiBpbj0iU291cmNlR3JhcGhpYyIgaW4yPSJlZmZlY3QxX2Ryb3BTaGFkb3dfNDk3NF83NTk2OSIgcmVzdWx0PSJzaGFwZSIvPgo8L2ZpbHRlcj4KPC9kZWZzPgo8L3N2Zz4K"
+                            alt="Chevron" width="12" height="12">
+                        <div class="dropdown-menu">
+                            <div class="dropdown-heading"><span>New Customer?</span><span class="sign-up">Sign Up</span>
+                            </div>
+                            <hr>
+                            <a title="My Profile">
+                                <li class="list_design">
+                                    <div class="list_div"><img class="SFnind"
+                                            src="https://static-assets-web.flixcart.com/batman-returns/batman-returns/p/images/profile-52e0dc.svg"
+                                            alt="My Profile" width="18" height="18"></div>My Profile
+                                </li>
+                            </a>
+                            <a title="Flipkart Plus Zone">
+                                <li class="list_design">
+                                    <div class="list_div"><img class="SFnind"
+                                            src="https://static-assets-web.flixcart.com/batman-returns/batman-returns/p/images/fkplus-4ff29a.svg"
+                                            alt="Flipkart Plus Zone" width="18" height="18"></div>Flipkart Plus Zone
+                                </li>
+                            </a>
+                            <a title="Orders">
+                                <li class="list_design">
+                                    <div class="list_div"><img class="SFnind"
+                                            src="https://static-assets-web.flixcart.com/batman-returns/batman-returns/p/images/orders-bfe8c4.svg"
+                                            alt="Orders" width="18" height="18"></div>Orders
+                                </li>
+                            </a>
+                            <a title="Wishlist">
+                                <li class="list_design">
+                                    <div class="list_div"><img class="SFnind"
+                                            src="data:image/svg+xml;base64,PHN2ZyB3aWR0aD0iMjQiIGhlaWdodD0iMjQiIHZpZXdCb3g9IjAgMCAyNCAyNCIgZmlsbD0ibm9uZSIgeG1sbnM9Imh0dHA6Ly93d3cudzMub3JnLzIwMDAvc3ZnIj4KPHBhdGggZD0iTTEyIDIwLjI0OUMxMiAyMC4yNDkgMi42MjUgMTQuOTk5IDIuNjI1IDguNjI0MDNDMi42MjUgNy40OTcwNSAzLjAxNTQ2IDYuNDA0ODggMy43Mjk5NiA1LjUzMzM0QzQuNDQ0NDUgNC42NjE3OSA1LjQzODg0IDQuMDY0NzIgNi41NDM5MyAzLjg0MzdDNy42NDkwMyAzLjYyMjY4IDguNzk2NTcgMy43OTEzNyA5Ljc5MTMxIDQuMzIxMDZDMTAuNzg2MSA0Ljg1MDc2IDExLjU2NjUgNS43MDg3NCAxMiA2Ljc0OTAzVjYuNzQ5MDNDMTIuNDMzNSA1LjcwODc0IDEzLjIxMzkgNC44NTA3NiAxNC4yMDg3IDQuMzIxMDZDMTUuMjAzNCAzLjc5MTM3IDE2LjM1MSAzLjYyMjY4IDE3LjQ1NjEgMy44NDM3QzE4LjU2MTIgNC4wNjQ3MiAxOS41NTU1IDQuNjYxNzkgMjAuMjcgNS41MzMzNEMyMC45ODQ1IDYuNDA0ODggMjEuMzc1IDcuNDk3MDUgMjEuMzc1IDguNjI0MDNDMjEuMzc1IDE0Ljk5OSAxMiAyMC4yNDkgMTIgMjAuMjQ5WiIgc3Ryb2tlPSIjMjEyMTIxIiBzdHJva2Utd2lkdGg9IjEuNCIgc3Ryb2tlLWxpbmVjYXA9InJvdW5kIiBzdHJva2UtbGluZWpvaW49InJvdW5kIi8+Cjwvc3ZnPgo="
+                                            alt="Wishlist" width="18" height="18"></div>Wishlist
+                                </li>
+                            </a>
+                            <a title="Rewards">
+                                <li class="list_design">
+                                    <div class="list_div"><img class="SFnind"
+                                            src="https://static-assets-web.flixcart.com/batman-returns/batman-returns/p/images/rewards-fbd212.svg"
+                                            alt="Rewards" width="18" height="18"></div>Rewards
+                                </li>
+                            </a>
+                            <a title="Gift Cards">
+                                <li class="list_design">
+                                    <div class="list_div"><img class="SFnind"
+                                            src="https://static-assets-web.flixcart.com/batman-returns/batman-returns/p/images/giftCard-bd87e1.svg"
+                                            alt="Gift Cards" width="18" height="18"></div>Gift Cards
+                                </li>
+                            </a>
+                        </div>
+                    </div>
+                </div>
+                <div class="position">
+                    <div class="flex_css"><a title="Cart"><img
+                                src="https://static-assets-web.flixcart.com/batman-returns/batman-returns/p/images/header_cart-eed150.svg"
+                                alt="Cart" width="18" height="18"></a><a class="none"
+                            href="/viewcart?marketplace=FLIPKART" title="Cart">Cart</a></div>
+                </div>
+                <div class="position">
+                    <div class="flex_css"><a title="Become a Seller"><img
+                                src="https://static-assets-web.flixcart.com/batman-returns/batman-returns/p/images/Store-9eeae2.svg"
+                                alt="Become a Seller"></a><a class="none" title="Become a Seller">Become a Seller</a>
+                    </div>
+                </div>
+                <div>
+                    <div class="flex_css more">
+                        <div><a class="align_cls" title="Dropdown with more help links" aria-haspopup="true"><img
+                                    src="https://static-assets-web.flixcart.com/batman-returns/batman-returns/p/images/header_3verticalDots-ea7819.svg"
+                                    width="24" height="24" alt="Dropdown with more help links"></a></div>
+                        <div class="more-dropdown">
+                            <a title="Notification Preferences">
+                                <div class="list_div">
+                                    <img src="https://static-assets-web.flixcart.com/batman-returns/batman-returns/p/images/notificationPreferences-cfffaf.svg"
+                                        width="18" height="18" alt="Notification Preferences">
+                                </div>
+                                Notification Preferences
+                            </a>
+                            <a title="24x7 Customer Care">
+                                <div class="list_div">
+                                    <img src="https://static-assets-web.flixcart.com/batman-returns/batman-returns/p/images/helpcenter-7d90c0.svg"
+                                        width="18" height="18" alt="24x7 Customer Care">
+                                </div>
+                                24x7 Customer Care
+                            </a>
+                            <a title="Advertise">
+                                <div class="list_div">
+                                    <img src="https://static-assets-web.flixcart.com/batman-returns/batman-returns/p/images/advertise-298691.svg"
+                                        alt="Advertise" width="18" height="18">
+                                </div>
+                                Advertise
+                            </a>
+                            <a title="Download App">
+                                <div class="list_div">
+                                    <img src="https://static-assets-web.flixcart.com/batman-returns/batman-returns/p/images/downloadApp-2ea657.svg"
+                                        alt="Download App" width="18" height="18">
+                                </div>
+                                Download App
+                            </a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </header>
+
+    <main class="main">
+        <div class="items">
+            <div class="items_height">
+                <div class="item_flex">
+                    <a class="a">
+                        <div>
+                            <div class="align_center">
+                                <div class="mb">
+                                    <div class="item_div w-64"><img alt="Grocery"
+                                            src="https://rukminim2.flixcart.com/flap/64/64/image/29327f40e9c4d26b.png?q=100">
+                                    </div>
+                                </div><span class="item_name"><span>Grocery</span></span>
+                            </div>
+                        </div>
+                    </a>
+                    <a class="a">
+                        <div>
+                            <div class="align_center">
+                                <div class="mb">
+                                    <div class="item_div w-64"><img alt="Mobiles"
+                                            src="https://rukminim2.flixcart.com/flap/64/64/image/22fddf3c7da4c4f4.png?q=100">
+                                    </div>
+                                </div><span class="item_name"><span>Mobiles</span></span>
+                            </div>
+                        </div>
+                    </a>
+                    <a class="a">
+                        <div>
+                            <div class="align_center">
+                                <div class="mb">
+                                    <div class="item_div w-64"><img alt="Fashion"
+                                            src="https://rukminim2.flixcart.com/fk-p-flap/64/64/image/0d75b34f7d8fbcb3.png?q=100">
+                                    </div>
+                                </div><span class="item_name"><span>Fashion</span></span>
+                            </div>
+                        </div>
+                    </a>
+                    <a class="a">
+                        <div>
+                            <div class="align_center">
+                                <div class="mb">
+                                    <div class="item_div w-64"><img alt="Electronics"
+                                            src="https://rukminim2.flixcart.com/flap/64/64/image/69c6589653afdb9a.png?q=100">
+                                    </div>
+                                </div><span class="item_name"><span>Electronics</span></span>
+                            </div>
+                        </div>
+                    </a>
+                    <a class="a">
+                        <div>
+                            <div class="align_center">
+                                <div class="mb">
+                                    <div class="item_div w-64"><img alt="Home &amp; Furniture"
+                                            src="https://rukminim2.flixcart.com/flap/64/64/image/ab7e2b022a4587dd.jpg?q=100">
+                                    </div>
+                                </div><span class="item_name"><span>Home & Furniture</span></span>
+                            </div>
+                        </div>
+                    </a>
+                    <a class="a">
+                        <div>
+                            <div class="align_center">
+                                <div class="mb">
+                                    <div class="item_div w-64"><img alt="Appliances"
+                                            src="https://rukminim2.flixcart.com/fk-p-flap/64/64/image/0139228b2f7eb413.jpg?q=100">
+                                    </div>
+                                </div><span class="item_name"><span>Home Appliances</span></span>
+                            </div>
+                        </div>
+                    </a>
+                    <a class="a">
+                        <div>
+                            <div class="align_center">
+                                <div class="mb">
+                                    <div class="item_div w-64"><img alt="Flight Bookings"
+                                            src="https://rukminim2.flixcart.com/flap/64/64/image/71050627a56b4693.png?q=100">
+                                    </div>
+                                </div><span class="item_name"><span>Flight Bookings</span></span>
+                            </div>
+                        </div>
+                    </a>
+                    <a class="a">
+                        <div>
+                            <div class="align_center">
+                                <div class="mb">
+                                    <div class="item_div w-64"><img alt="Beauty, Toys &amp; More"
+                                            src="https://rukminim2.flixcart.com/flap/64/64/image/dff3f7adcf3a90c6.png?q=100">
+                                    </div>
+                                </div><span class="item_name"><span>Beauty,Toys & More</span></span>
+                            </div>
+                        </div>
+                    </a>
+                    <a class="a">
+                        <div>
+                            <div class="align_center">
+                                <div class="mb">
+                                    <div class="item_div w-64"><img alt="Two Wheelers"
+                                            src="https://rukminim2.flixcart.com/fk-p-flap/64/64/image/05d708653beff580.png?q=100">
+                                    </div>
+                                </div><span class="item_name"><span>Two
+                                        Wheelers</span></span>
+                            </div>
+                        </div>
+                    </a>
+                </div>
+            </div>
+        </div>
+        <div class="mtb">
+            <div class="carousel">
+                <div class="slides">
+                    <div class="slide"><img src="./assets/556cabb542d46367.webp" alt="Image" data-highres-loaded="true"
+                            fetchpriority="auto" class="image_css">
+                    </div>
+                    <div class="slide"><img src="./assets/1338bd4fc60390d8.webp" alt="Image" data-highres-loaded="true"
+                            fetchpriority="auto" class="image_css">
+                    </div>
+                    <div class="slide"><img src="./assets/1558a721300c7f6d.webp" alt="Image" class="image_css"
+                            data-highres-loaded="true" fetchpriority="auto">
+                    </div>
+                    <div class="slide"><img src="./assets/076c4f2ee87225d7.webp" alt="Image" data-highres-loaded="true"
+                            fetchpriority="auto" class="image_css">
+                    </div>
+                    <div class="slide"><img src="./assets/5b309e98775e22e4.webp" alt="Image" data-highres-loaded="true"
+                            fetchpriority="auto" class="image_css">
+                    </div>
+                </div>
+            </div>
+            <div class="w-100">
+                <div class="indicators">
+                    <div class="bar" data-slide="0">
+                        <div class="bar-fill"></div>
+                    </div>
+                    <div class="bar" data-slide="1">
+                        <div class="bar-fill"></div>
+                    </div>
+                    <div class="bar" data-slide="2">
+                        <div class="bar-fill"></div>
+                    </div>
+                    <div class="bar" data-slide="3">
+                        <div class="bar-fill"></div>
+                    </div>
+                    <div class="bar" data-slide="4">
+                        <div class="bar-fill"></div>
+                    </div>
+                </div>
+            </div>
+        </div>
+        <div class="mtb">
+            <div class="width">
+                <div class="list_flex">
+                    <div class="list_heading">
+                        <div class="list_heading_name">Best of Electronics</div>
+                    </div>
+                    <div class="list_items_flex">
+                        <div class="list_item">
+                            <div class="list_prod">
+                                <div class="list">
+                                    <div class="list1">
+                                        <img src="https://rukminim1.flixcart.com/image/110/110/xif0q/smartwatch/5/v/s/-original-imagxrhetgfuebnn.jpeg?q=90"
+                                            alt="Image" width="108" height="108" class="list_img">
+                                        <div class="list_name">
+                                            Fastrack Smartwatches</div>
+                                        <div class="list_subtext">
+                                            From ₹1,399</div>
+                                    </div>
+                                </div>
+                                <div class="list">
+                                    <div class="list1">
+                                        <img src="https://rukminim1.flixcart.com/image/120/120/l58iaa80/headphone/k/z/m/nord-buds-ce-oneplus-original-imagfyk4hyvgg6ze.jpeg?q=90"
+                                            width="108" height="108" alt="Image" class="list_img">
+                                        <div class="list_name">
+                                            Best Truewireless Headphones</div>
+                                        <div class="list_subtext">
+                                            Grab Now</div>
+                                    </div>
+                                </div>
+                                <div class="list">
+                                    <div class="list1">
+                                        <img src="https://rukminim1.flixcart.com/image/110/110/xif0q/smartwatch/x/l/3/-original-imahy7fh7nbgud85.jpeg?q=90"
+                                            width="108" height="108" alt="Image" class="list_img">
+                                        <div class="list_name">
+                                            boAt Smartwatches</div>
+                                        <div class="list_subtext">
+                                            From ₹999</div>
+                                    </div>
+                                </div>
+                                <div class="list">
+                                    <div class="list1">
+                                        <img src="https://rukminim1.flixcart.com/image/110/110/kz1lle80/smartwatch/m/f/q/-original-imagb54tb6fpurze.jpeg?q=90"
+                                            width="108" height="108" alt="Image" class="list_img">
+                                        <div class="list_name">
+                                            Noise Smartwatches</div>
+                                        <div class="list_subtext">
+                                            From ₹1,099</div>
+                                    </div>
+                                </div>
+                                <div class="list">
+                                    <div class="list1">
+                                        <img src="https://rukminim1.flixcart.com/image/110/110/xif0q/monitor/h/x/g/-original-imah897vhgkh3eem.jpeg?q=90"
+                                            width="108" height="108" alt="Image" class="list_img">
+                                        <div class="list_name">
+                                            BenQ Monitors</div>
+                                        <div class="list_subtext">
+                                            From ₹9990</div>
+                                    </div>
+                                </div>
+                                <div class="list">
+                                    <div class="list1">
+                                        <img src="https://rukminim1.flixcart.com/image/110/110/xif0q/projector/q/7/6/i9-pro-10-ei9027-led-projector-egate-original-imah5e3bggu5qcgp.jpeg?q=90"
+                                            width="108" height="108" alt="Image" class="list_img">
+                                        <div class="list_name">
+                                            Projector</div>
+                                        <div class="list_subtext">
+                                            From ₹6990</div>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+        <div class="mtb">
+            <div class="width">
+                <div class="list_flex">
+                    <div class="list_heading">
+                        <div class="list_heading_name">Beauty, Food, Toys & more</div>
+                    </div>
+                    <div class="list_items_flex">
+                        <div class="list_item">
+                            <div class="list_prod">
+                                <div class="list">
+                                    <div class="list1">
+                                        <img src="https://rukminim2.flixcart.com/image/110/110/kx50gi80/pen/h/z/k/119766-flair-original-imag9nzubznagufg.jpeg?q=90"
+                                            alt="Image" width="108" height="108" class="list_img">
+                                        <div class="list_name">
+                                            Top Selling Stationery</div>
+                                        <div class="list_subtext">
+                                            From ₹49</div>
+                                    </div>
+                                </div>
+                                <div class="list">
+                                    <div class="list1">
+                                        <img src="https://rukminim2.flixcart.com/image/110/110/kzegk280/action-figure/9/v/t/3-30155-mcfarlane-2-5-original-imagbeyyzehpyk2m.jpeg?q=90"
+                                            width="108" height="108" alt="Image" class="list_img">
+                                        <div class="list_name">
+                                            Best of Action Toys</div>
+                                        <div class="list_subtext">
+                                            Up to 70% Off
+                                        </div>
+
+                                    </div>
+                                </div>
+                                <div class="list">
+                                    <div class="list1">
+                                        <img src="https://rukminim2.flixcart.com/image/110/110/k0plpjk0/remote-control-toy/9/g/k/4-function-remote-control-high-speed-big-racing-car-toy-funkey-original-imafkg33umd8dy93.jpeg?q=90"
+                                            width="108" height="108" alt="Image" class="list_img">
+                                        <div class="list_name">
+                                            Remote Control Toys</div>
+                                        <div class="list_subtext">
+                                            Up to 80% Off</div>
+                                    </div>
+                                </div>
+                                <div class="list">
+                                    <div class="list1">
+                                        <img src="https://rukminim2.flixcart.com/image/110/110/jxz0brk0/stuffed-toy/n/t/s/4-feet-pink-very-beautiful-best-quality-for-special-gift-125-13-original-imafgv92puzkdytg.jpeg?q=90"
+                                            width="108" height="108" alt="Image" class="list_img">
+                                        <div class="list_name">
+                                            Soft Toys</div>
+                                        <div class="list_subtext">
+                                            Upto 70% Off</div>
+                                    </div>
+                                </div>
+                                <div class="list">
+                                    <div class="list1">
+                                        <img src="https://rukminim2.flixcart.com/image/110/110/kzzw5u80/coffee/s/b/x/-original-imagbwf3wvhzfh5z.jpeg?q=90"
+                                            width="108" height="108" alt="Image" class="list_img">
+                                        <div class="list_name">
+                                            Coffee Powder</div>
+                                        <div class="list_subtext">
+                                            Upto 80% Off</div>
+                                    </div>
+                                </div>
+                                <div class="list">
+                                    <div class="list1">
+                                        <img src="https://rukminim2.flixcart.com/image/110/110/k6fd47k0/nut-dry-fruit/p/z/7/200-100-natural-california-pouch-happilo-original-imafzvw2tcazeur6.jpeg?q=90"
+                                            width="108" height="108" alt="Image" class="list_img">
+                                        <div class="list_name">
+                                            Dry Fruits</div>
+                                        <div class="list_subtext">
+                                            Upto 75% Off</div>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+        <div class="seperate_items_mtb">
+            <div class="width">
+                <div class="seperate_items_flex">
+                    <div class="seperate_items_parent_flex">
+                        <div class="seperate_items_inner_flex">
+                            <div class="seperate_items_prod">
+                                <div class="seperate_items">
+                                    <div class="seperate_items1">
+                                        <div class="seperate_items_header">
+                                            <div class="seperate_items_name">
+                                                Ganesh Chaturthi Specials</div>
+                                            <div class="seperate_icon_div">
+                                                <div class="seperate_icon">
+                                                    <svg width="16" height="16" fill="none" viewBox="0 0 17 17"
+                                                        style="margin: 4px;">
+                                                        <path d="m6.627 3.749 5 5-5 5" stroke="#FFFFFF"
+                                                            stroke-width="1.2" stroke-linecap="round"
+                                                            stroke-linejoin="round"></path>
+                                                    </svg>
+                                                </div>
+                                            </div>
+                                        </div>
+                                        <div class="seperate_items_content">
+                                            <div class="seperate_content_item1">
+                                                <div class="seperate_item_list">
+                                                    <div class="seperate_item_list_align">
+                                                        <div class="align_name_img_flex">
+                                                            <img src="https://rukminim2.flixcart.com/image/210/210/xif0q/shoe/b/a/m/7-01-alasdair-white-original-imahc9xarfgs9rpm.jpeg?q=80"
+                                                                width="141px" height="141px" alt="Image"
+                                                                class="align_name_img">
+                                                        </div>
+                                                        <div class="align_name">
+                                                            <div class="align_name_text">Men’s Slippers & Flip
+                                                                Flops
+                                                            </div>
+                                                            <div class="align_name_subtext">
+                                                                <div class="align_name_subText_align">Min. 70%
+                                                                    Off</div>
+                                                            </div>
+                                                        </div>
+                                                    </div>
+                                                </div>
+                                                <div class="seperate_item_list">
+                                                    <div class="seperate_item_list_align">
+                                                        <div class="align_name_img_flex">
+                                                            <img src="https://rukminim2.flixcart.com/image/210/210/l2f20sw0/sari/f/3/j/free-3157-mysore-black-kanooda-prints-unstitched-original-imagdrk4ts47r9jv.jpeg?q=80"
+                                                                alt="Image" class="align_name_img" width="141px"
+                                                                height="141px">
+                                                        </div>
+                                                        <div class="align_name">
+                                                            <div class="align_name_text">Women's Sarees
+                                                            </div>
+                                                            <div class="align_name_subtext">
+                                                                <div class="align_name_subText_align">Special offer
+                                                                </div>
+                                                            </div>
+                                                        </div>
+                                                    </div>
+                                                </div>
+                                                <div class="seperate_item_list">
+                                                    <div class="seperate_item_list_align">
+                                                        <div class="align_name_img_flex">
+                                                            <img src="https://rukminim2.flixcart.com/image/210/210/xif0q/rucksack/b/x/k/trekking-bag-hikking-backpack-for-travel-outdoor-rucksack-60-l-original-imah9sypd73jqkhm.jpeg?q=80"
+                                                                width="141px" height="141px" alt="Image"
+                                                                class="align_name_img">
+                                                        </div>
+                                                        <div class="align_name">
+                                                            <div class="align_name_text">Laptop Bags
+                                                            </div>
+                                                            <div class="align_name_subtext">
+                                                                <div class="align_name_subText_align">Min. 70%
+                                                                    Off</div>
+                                                            </div>
+                                                        </div>
+                                                    </div>
+                                                </div>
+                                                <div class="seperate_item_list">
+                                                    <div class="seperate_item_list_align">
+                                                        <div class="align_name_img_flex">
+                                                            <img src="https://rukminim2.flixcart.com/image/210/210/xif0q/t-shirt/e/d/c/xxl-mens-strip-polo-hs-black-red-tb-blue-original-imahfdzkrtqyqtzx.jpeg?q=80"
+                                                                width="141px" height="141px" alt="Image"
+                                                                class="align_name_img">
+                                                        </div>
+                                                        <div class="align_name">
+                                                            <div class="align_name_text">Men’s T-shirts
+                                                            </div>
+                                                            <div class="align_name_subtext">
+                                                                <div class="align_name_subText_align">Special offer
+                                                                </div>
+                                                            </div>
+                                                        </div>
+                                                    </div>
+                                                </div>
+                                            </div>
+                                        </div>
+                                    </div>
+                                </div>
+                                <div class="seperate_items">
+                                    <div class="seperate_items1">
+                                        <div class="seperate_items_header">
+                                            <div class="seperate_items_name">
+                                                Home Decor & Furnishings</div>
+                                            <div class="seperate_icon_div">
+                                                <div class="seperate_icon">
+                                                    <svg width="16" height="16" fill="none" viewBox="0 0 17 17"
+                                                        style="margin: 4px;">
+                                                        <path d="m6.627 3.749 5 5-5 5" stroke="#FFFFFF"
+                                                            stroke-width="1.2" stroke-linecap="round"
+                                                            stroke-linejoin="round"></path>
+                                                    </svg>
+                                                </div>
+                                            </div>
+                                        </div>
+
+                                        <div class="seperate_items_content">
+                                            <div class="seperate_content_item1">
+                                                <div class="seperate_item_list">
+                                                    <div class="seperate_item_list_align">
+                                                        <div class="align_name_img_flex">
+                                                            <img src="https://rukminim2.flixcart.com/image/210/210/xif0q/shopsy-fruit-vegetable-basket/g/q/n/vm-4xl-new-trolley-vm-bond-original-imahddwqvjub664h.jpeg?q=80"
+                                                                width="141px" height="141px" alt="Image"
+                                                                class="align_name_img">
+                                                        </div>
+                                                        <div class="align_name">
+                                                            <div class="align_name_text">Kitchen Trolleys
+                                                            </div>
+                                                            <div class="align_name_subtext">
+                                                                <div class="align_name_subText_align">Min. 50%
+                                                                    Off</div>
+                                                            </div>
+                                                        </div>
+                                                    </div>
+                                                </div>
+                                                <div class="seperate_item_list">
+                                                    <div class="seperate_item_list_align">
+                                                        <div class="align_name_img_flex">
+                                                            <img src="https://rukminim2.flixcart.com/image/210/210/xif0q/shopsy-shoe-rack/q/1/r/28-58-1-95-multipurpose-6-layer-love-bird-print-shoe-rack-original-imagzqfphwtpdvtu.jpeg?q=80"
+                                                                width="141px" height="141px" alt="Image"
+                                                                class="align_name_img">
+                                                        </div>
+                                                        <div class="align_name">
+                                                            <div class="align_name_text">Shoe Rocks
+                                                            </div>
+                                                            <div class="align_name_subtext">
+                                                                <div class="align_name_subText_align">Min. 50%
+                                                                    Off</div>
+                                                            </div>
+                                                        </div>
+                                                    </div>
+                                                </div>
+                                                <div class="seperate_item_list">
+                                                    <div class="seperate_item_list_align">
+                                                        <div class="align_name_img_flex">
+                                                            <img src="https://rukminim2.flixcart.com/image/210/210/xif0q/bouncer/j/b/c/cotton-swing-for-kids-baby-s-children-folding-and-washable-1-original-imagh8evru6wsd5j.jpeg?q=80"
+                                                                width="141px" height="141px" alt="Image"
+                                                                class="align_name_img">
+                                                        </div>
+                                                        <div class="align_name">
+                                                            <div class="align_name_text">Hammock Swings
+                                                            </div>
+                                                            <div class="align_name_subtext">
+                                                                <div class="align_name_subText_align">Min. 50%
+                                                                    Off</div>
+                                                            </div>
+                                                        </div>
+                                                    </div>
+                                                </div>
+                                                <div class="seperate_item_list">
+                                                    <div class="seperate_item_list_align">
+                                                        <div class="align_name_img_flex">
+                                                            <img src="https://rukminim2.flixcart.com/image/210/210/xif0q/bed/g/v/x/single-na-no-synthetic-no-portable-folding-bed-3x6-feet-bed-size-original-imags27jhvtjrkfc.jpeg?q=80"
+                                                                width="141px" height="141px" alt="Image"
+                                                                class="align_name_img">
+                                                        </div>
+                                                        <div class="align_name">
+                                                            <div class="align_name_text">Beds
+                                                            </div>
+                                                            <div class="align_name_subtext">
+                                                                <div class="align_name_subText_align">Min. 50%
+                                                                    Off</div>
+                                                            </div>
+                                                        </div>
+                                                    </div>
+                                                </div>
+                                            </div>
+                                        </div>
+                                    </div>
+                                </div>
+                                <div class="seperate_items">
+                                    <div class="seperate_items1">
+                                        <div class="seperate_items_header">
+                                            <div class="seperate_items_name">
+                                                Make your home stylish</div>
+                                            <div class="seperate_icon_div">
+                                                <div class="seperate_icon">
+                                                    <svg width="16" height="16" fill="none" viewBox="0 0 17 17"
+                                                        style="margin: 4px;">
+                                                        <path d="m6.627 3.749 5 5-5 5" stroke="#FFFFFF"
+                                                            stroke-width="1.2" stroke-linecap="round"
+                                                            stroke-linejoin="round"></path>
+                                                    </svg>
+                                                </div>
+                                            </div>
+                                        </div>
+
+                                        <div class="seperate_items_content">
+                                            <div class="seperate_content_item1">
+                                                <div class="seperate_item_list">
+                                                    <div class="seperate_item_list_align">
+                                                        <div class="align_name_img_flex">
+                                                            <img src="https://rukminim2.flixcart.com/image/210/210/xif0q/dslr-camera/i/o/c/eos-r100-24-1-eos-r100-kit-canon-original-imagqeydhsxgacxp.jpeg?q=80"
+                                                                width="141px" height="141px" alt="Image"
+                                                                class="align_name_img">
+                                                        </div>
+                                                        <div class="align_name">
+                                                            <div class="align_name_text">DSLR & Mirrorless
+                                                            </div>
+                                                            <div class="align_name_subtext">
+                                                                <div class="align_name_subText_align">Min. 30%
+                                                                    Off</div>
+                                                            </div>
+                                                        </div>
+                                                    </div>
+                                                </div>
+                                                <div class="seperate_item_list">
+                                                    <div class="seperate_item_list_align">
+                                                        <div class="align_name_img_flex">
+                                                            <img src="https://rukminim2.flixcart.com/image/210/210/xif0q/drone/e/f/q/102-30-1-e88-pro-4k-camera-drone-with-wifi-fpv-brushless-motor-original-imahf9j7dreqxmwd.jpeg?q=80"
+                                                                width="141px" height="141px" alt="Image"
+                                                                class="align_name_img">
+                                                        </div>
+                                                        <div class="align_name">
+                                                            <div class="align_name_text">Cameras
+                                                            </div>
+                                                            <div class="align_name_subtext">
+                                                                <div class="align_name_subText_align">Min. 30%
+                                                                    Off
+                                                                </div>
+                                                            </div>
+                                                        </div>
+                                                    </div>
+                                                </div>
+                                                <div class="seperate_item_list">
+                                                    <div class="seperate_item_list_align">
+                                                        <div class="align_name_img_flex">
+                                                            <img src="https://rukminim2.flixcart.com/image/210/210/xif0q/trimmer/1/l/p/1-10-mm-t-blade-hair-clippr-waterproof-trimmer-90-min-stainless-original-imagn9xmrjfzfkyn.jpeg?q=80"
+                                                                width="141px" height="141px" alt="Image"
+                                                                class="align_name_img">
+                                                        </div>
+                                                        <div class="align_name">
+                                                            <div class="align_name_text">Trimmers
+                                                            </div>
+                                                            <div class="align_name_subtext">
+                                                                <div class="align_name_subText_align">Min. 50%
+                                                                    Off</div>
+                                                            </div>
+                                                        </div>
+                                                    </div>
+                                                </div>
+                                                <div class="seperate_item_list">
+                                                    <div class="seperate_item_list_align">
+                                                        <div class="align_name_img_flex">
+                                                            <img src="https://rukminim2.flixcart.com/image/210/210/xif0q/shaver/b/u/o/538-h-t-c-trimmer-rechargeable-professional-hair-trimmer-shaver-original-imahezewzseufvvy.jpeg?q=80"
+                                                                width="141px" height="141px" alt="Image"
+                                                                class="align_name_img">
+                                                        </div>
+                                                        <div class="align_name">
+                                                            <div class="align_name_text">Shavers
+                                                            </div>
+                                                            <div class="align_name_subtext">
+                                                                <div class="align_name_subText_align">Min. 50%
+                                                                    Off</div>
+                                                            </div>
+                                                        </div>
+                                                    </div>
+                                                </div>
+                                            </div>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+        <div class="pic_mtb">
+            <div class="width_height">
+                <div class="list_flex">
+                    <div class="pic_items_flex">
+                        <div class="list_item">
+                            <div class="pic_prod">
+                                <div class="list">
+                                    <div class="pic_list1">
+                                        <img src="https://rukminim2.flixcart.com/fk-p-flap/490/200/image/ef7fc893120adb6c.png?q=80"
+                                            alt="Image" class="pic_img">
+                                    </div>
+                                </div>
+                                <div class="list">
+                                    <div class="pic_list1">
+                                        <img src="https://rukminim2.flixcart.com/fk-p-flap/490/200/image/4a449e787df7fa2c.png?q=80"
+                                            alt="Image" class="pic_img">
+                                    </div>
+                                </div>
+                                <div class="list">
+                                    <div class="pic_list1">
+                                        <img src="https://rukminim2.flixcart.com/fk-p-flap/490/200/image/d677376ebd737c1e.png?q=80"
+                                            alt="Image" class="pic_img">
+                                    </div>
+                                </div>
+                                <div class="list">
+                                    <div class="pic_list1">
+                                        <img src="https://rukminim2.flixcart.com/fk-p-flap/490/200/image/e60a2b9e80cc0393.jpg?q=80"
+                                            alt="Image" class="pic_img">
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+        <div class="mtb">
+            <div class="width_height">
+                <div class="list_flex">
+                    <div class="large_pic_items_flex">
+                        <div class="list_item">
+                            <div class="large_pic_prod">
+                                <div class="list">
+                                    <div class="large_pic_list1">
+                                        <img src="https://rukminim2.flixcart.com/fk-p-flap/520/280/image/b9ebd15a7ef5ae15.jpg?q=80"
+                                            alt="Image" class="large_pic_img">
+                                    </div>
+                                </div>
+                                <div class="list">
+                                    <div class="large_pic_list1">
+                                        <img src="https://rukminim2.flixcart.com/fk-p-flap/520/280/image/e25af625ed7ad312.jpg?q=80"
+                                            alt="Image" class="large_pic_img">
+                                    </div>
+                                </div>
+                                <div class="list">
+                                    <div class="large_pic_list1">
+                                        <img src="https://rukminim2.flixcart.com/fk-p-flap/520/280/image/28779994fdb1f666.jpg?q=80"
+                                            alt="Image" class="large_pic_img">
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+        <div class="mtb">
+            <div class="width_height">
+                <div class="list_flex">
+                    <div class="large_pic_items_flex">
+                        <div class="list_item">
+                            <div class="large_pic_prod">
+                                <div class="list">
+                                    <div class="large_pic_list1">
+                                        <img src="https://rukminim2.flixcart.com/fk-p-flap/520/280/image/b4562193d4d123e4.jpg?q=80"
+                                            alt="Image" class="large_pic_img">
+                                    </div>
+                                </div>
+                                <div class="list">
+                                    <div class="large_pic_list1">
+                                        <img src="https://rukminim2.flixcart.com/fk-p-flap/520/280/image/82e576bc798ccb37.jpg?q=80"
+                                            alt="Image" class="large_pic_img">
+                                    </div>
+                                </div>
+                                <div class="list">
+                                    <div class="large_pic_list1">
+                                        <img src="https://rukminim2.flixcart.com/fk-p-flap/520/280/image/da93ed258c4b1f1b.jpg?q=80"
+                                            alt="Image" class="large_pic_img">
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+        <div class="mtb">
+            <div class="width">
+                <div class="list_flex">
+                    <div class="list_heading">
+                        <div class="list_heading_name">Sports, Healthcare & more</div>
+                    </div>
+                    <div class="list_items_flex">
+                        <div class="list_item">
+                            <div class="list_prod">
+                                <div class="list">
+                                    <div class="list1">
+                                        <img src="https://rukminim2.flixcart.com/image/110/110/kl5hh8w0/puzzle/g/n/g/60-wooden-earth-jigsaw-puzzle-60-pcs-webby-original-imagyc8hsdztzdzb.jpeg?q=90"
+                                            alt="Image" width="108" height="108" class="list_img">
+                                        <div class="list_name">
+                                            Puzzles & Cubes</div>
+                                        <div class="list_subtext">
+                                            From ₹79</div>
+                                    </div>
+                                </div>
+                                <div class="list">
+                                    <div class="list1">
+                                        <img src="https://rukminim2.flixcart.com/image/110/110/kiqbma80-0/musical-toy/s/k/b/xylophone-guitar-wooden-kids-first-musical-sound-instrument-toy-original-imafyfszcjkjcwwz.jpeg?q=90"
+                                            width="108" height="108" alt="Image" class="list_img">
+                                        <div class="list_name">
+                                            Musical Toys</div>
+                                        <div class="list_subtext">
+                                            Under 199
+                                        </div>
+
+                                    </div>
+                                </div>
+                                <div class="list">
+                                    <div class="list1">
+                                        <img src="https://rukminim2.flixcart.com/image/110/110/ks6ef0w0/cereal-flake/q/w/h/1-oats-veggies-masala-oats-pouch-yogabar-original-imag5suhzvwy3xh4.jpeg?q=90"
+                                            width="108" height="108" alt="Image" class="list_img">
+                                        <div class="list_name">
+                                            Breakfast Cereal</div>
+                                        <div class="list_subtext">
+                                            Upto 75% Off</div>
+                                    </div>
+                                </div>
+                                <div class="list">
+                                    <div class="list1">
+                                        <img src="https://rukminim2.flixcart.com/image/110/110/krgohow0/learning-toy/1/a/h/mapology-ultimate-indian-combo-india-with-capitals-map-puzzle-original-imag59f2vyh63v9x.jpeg?q=90"
+                                            width="108" height="108" alt="Image" class="list_img">
+                                        <div class="list_name">
+                                            Learning & Educational Games</div>
+                                        <div class="list_subtext">
+                                            Up to 80% Off</div>
+                                    </div>
+                                </div>
+                                <div class="list">
+                                    <div class="list1">
+                                        <img src="https://rukminim2.flixcart.com/image/110/110/kcjexe80/honey/w/y/4/1-honey-saffola-original-imaftn9ppz2shxzg.jpeg?q=90"
+                                            width="108" height="108" alt="Image" class="list_img">
+                                        <div class="list_name">
+                                            Honey</div>
+                                        <div class="list_subtext">
+                                            Upto 75% Off</div>
+                                    </div>
+                                </div>
+                                <div class="list">
+                                    <div class="list1">
+                                        <img src="https://rukminim2.flixcart.com/image/110/110/kkimfm80/tea/z/n/1/premium-pouch-regular-tea-powder-tata-original-imafzuf2mnubzphd.jpeg?q=90"
+                                            width="108" height="108" alt="Image" class="list_img">
+                                        <div class="list_name">
+                                            Tea Powder</div>
+                                        <div class="list_subtext">
+                                            Upto 75% Off</div>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+        <div class="mtb">
+            <div class="width">
+                <div class="list_flex">
+                    <div class="list_heading">
+                        <div class="list_heading_name">Top Deals</div>
+                    </div>
+                    <div class="list_items_flex">
+                        <div class="list_item">
+                            <div class="list_prod">
+                                <div class="list">
+                                    <div class="list1">
+                                        <img src="https://rukminim2.flixcart.com/image/110/110/xif0q/tablet/r/k/q/-original-imahayyde8ugshtm.jpeg?q=90"
+                                            alt="Image" width="108" height="108" class="list_img">
+                                        <div class="list_name">
+                                            Apple iPads</div>
+                                        <div class="list_subtext">
+                                            Shop Now!</div>
+                                    </div>
+                                </div>
+                                <div class="list">
+                                    <div class="list1">
+                                        <img src="https://rukminim2.flixcart.com/image/110/110/xif0q/perfume/a/k/i/100-mystic-bloom-perfume-for-women-floral-musky-notes-long-original-imahbyjrakcvmgqh.jpeg?q=90"
+                                            width="108" height="108" alt="Image" class="list_img">
+                                        <div class="list_name">
+                                            Perfume & more</div>
+                                        <div class="list_subtext">
+                                            Min 50% Off
+                                        </div>
+
+                                    </div>
+                                </div>
+                                <div class="list">
+                                    <div class="list1">
+                                        <img src="https://rukminim2.flixcart.com/image/110/110/kbzergw0/instant-camera/m/h/u/instax-instant-camera-mini-11-fujifilm-original-imaft7fpfzkcsequ.jpeg?q=90"
+                                            width="108" height="108" alt="Image" class="list_img">
+                                        <div class="list_name">
+                                            Instax Cameras</div>
+                                        <div class="list_subtext">
+                                            From ₹3,999</div>
+                                    </div>
+                                </div>
+                                <div class="list">
+                                    <div class="list1">
+                                        <img src="https://rukminim2.flixcart.com/image/110/110/kgqvlow0/battery-charger/d/a/7/apple-mhjd3hn-a-original-imafwwwfg5xgcctm.jpeg?q=90"
+                                            width="108" height="108" alt="Image" class="list_img">
+                                        <div class="list_name">
+                                            Buy Now</div>
+                                        <div class="list_subtext">
+                                            From ₹99</div>
+                                    </div>
+                                </div>
+                                <div class="list">
+                                    <div class="list1">
+                                        <img src="https://rukminim2.flixcart.com/image/110/110/xif0q/camera-bag/backpack/c/l/8/dslr-slr-camera-lens-shoulder-backpack-case-for-canon-nikon-original-imah3haqaezgr6pr.jpeg?q=90"
+                                            width="108" height="108" alt="Image" class="list_img">
+                                        <div class="list_name">
+                                            Camera Bags</div>
+                                        <div class="list_subtext">
+                                            Min 50% Off</div>
+                                    </div>
+                                </div>
+                                <div class="list">
+                                    <div class="list1">
+                                        <img src="https://rukminim2.flixcart.com/fk-p-flap/110/110/image/345cef25f4179b5c.jpg?q=90"
+                                            width="108" height="108" alt="Image" class="list_img">
+                                        <div class="list_name">
+                                            Bata, Khadim's ...</div>
+                                        <div class="list_subtext">
+                                            Under ₹499</div>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+        <div class="pic_mtb">
+            <div class="width_height">
+                <div class="list_flex">
+                    <div class="pic_items_flex">
+                        <div class="list_item">
+                            <div class="pic_prod">
+                                <div class="list">
+                                    <div class="pic_list1">
+                                        <img src="https://rukminim2.flixcart.com/fk-p-flap/490/200/image/0c3caad3b5ac48b0.jpg?q=80"
+                                            alt="Image" class="pic_img">
+                                    </div>
+                                </div>
+                                <div class="list">
+                                    <div class="pic_list1">
+                                        <img src="https://rukminim2.flixcart.com/fk-p-flap/490/200/image/4024b83cb986adf0.jpg?q=80"
+                                            alt="Image" class="pic_img">
+                                    </div>
+                                </div>
+                                <div class="list">
+                                    <div class="pic_list1">
+                                        <img src="https://rukminim2.flixcart.com/fk-p-flap/490/200/image/0b5fa1d4d70b8861.jpg?q=80"
+                                            alt="Image" class="pic_img">
+                                    </div>
+                                </div>
+                                <div class="list">
+                                    <div class="pic_list1">
+                                        <img src="https://rukminim2.flixcart.com/fk-p-flap/490/200/image/3f2a10bb6865e935.jpg?q=80"
+                                            alt="Image" class="pic_img">
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+        <div class="mtb">
+            <div class="width_height">
+                <div class="list_flex">
+                    <div class="large_pic_items_flex">
+                        <div class="list_item">
+                            <div class="large_pic_prod">
+                                <div class="list">
+                                    <div class="large_pic_list1">
+                                        <img src="https://rukminim2.flixcart.com/fk-p-flap/520/280/image/054b493f7f6751d7.png?q=80"
+                                            alt="Image" class="large_pic_img">
+                                    </div>
+                                </div>
+                                <div class="list">
+                                    <div class="large_pic_list1">
+                                        <img src="https://rukminim2.flixcart.com/fk-p-flap/520/280/image/22b2a956f2c35cc3.jpg?q=80"
+                                            alt="Image" class="large_pic_img">
+                                    </div>
+                                </div>
+                                <div class="list">
+                                    <div class="large_pic_list1">
+                                        <img src="https://rukminim2.flixcart.com/fk-p-flap/520/280/image/39e4840774ce9b22.jpg?q=80"
+                                            alt="Image" class="large_pic_img">
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+        <div class="mtb">
+            <div class="width_height">
+                <div class="list_flex">
+                    <div class="large_pic_items_flex">
+                        <div class="list_item">
+                            <div class="large_pic_prod">
+                                <div class="list">
+                                    <div class="large_pic_list1">
+                                        <img src="https://rukminim2.flixcart.com/fk-p-flap/520/280/image/5c3f79a17946b1c3.jpg?q=80"
+                                            alt="Image" class="large_pic_img">
+                                    </div>
+                                </div>
+                                <div class="list">
+                                    <div class="large_pic_list1">
+                                        <img src="https://rukminim2.flixcart.com/fk-p-flap/520/280/image/3e71db154778c782.jpg?q=80"
+                                            alt="Image" class="large_pic_img">
+                                    </div>
+                                </div>
+                                <div class="list">
+                                    <div class="large_pic_list1">
+                                        <img src="https://rukminim2.flixcart.com/fk-p-flap/520/280/image/9d2ac16293909213.jpg?q=80"
+                                            alt="Image" class="large_pic_img">
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+        <div class="seperate_items_mtb">
+            <div class="width">
+                <div class="seperate_items_flex">
+                    <div class="seperate_items_parent_flex">
+                        <div class="seperate_items_inner_flex">
+                            <div class="seperate_items_prod">
+                                <div class="seperate_items">
+                                    <div class="seperate_items1">
+                                        <div class="seperate_items_header">
+                                            <div class="seperate_items_name">
+                                                Home Decor & Furnishings</div>
+                                            <div class="seperate_icon_div">
+                                                <div class="seperate_icon">
+                                                    <svg width="16" height="16" fill="none" viewBox="0 0 17 17"
+                                                        style="margin: 4px;">
+                                                        <path d="m6.627 3.749 5 5-5 5" stroke="#FFFFFF"
+                                                            stroke-width="1.2" stroke-linecap="round"
+                                                            stroke-linejoin="round"></path>
+                                                    </svg>
+                                                </div>
+                                            </div>
+                                        </div>
+                                        <div class="seperate_items_content">
+                                            <div class="seperate_content_item1">
+                                                <div class="seperate_item_list">
+                                                    <div class="seperate_item_list_align">
+                                                        <div class="align_name_img_flex">
+                                                            <img src="https://rukminim2.flixcart.com/image/210/210/xif0q/bottle/t/i/0/-original-imahezf8va322wa7.jpeg?q=80"
+                                                                width="141px" height="141px" alt="Image"
+                                                                class="align_name_img">
+                                                        </div>
+                                                        <div class="align_name">
+                                                            <div class="align_name_text">Water Bottles & Flakes
+                                                            </div>
+                                                            <div class="align_name_subtext">
+                                                                <div class="align_name_subText_align">Top Collection
+                                                                </div>
+                                                            </div>
+                                                        </div>
+                                                    </div>
+                                                </div>
+                                                <div class="seperate_item_list">
+                                                    <div class="seperate_item_list_align">
+                                                        <div class="align_name_img_flex">
+                                                            <img src="https://rukminim2.flixcart.com/image/210/210/xif0q/umbrella/y/d/o/5-tu1-dkvdyenx-original-imahdhadgfu2vhmk.jpeg?q=80"
+                                                                alt="Image" class="align_name_img" width="141px"
+                                                                height="141px">
+                                                        </div>
+                                                        <div class="align_name">
+                                                            <div class="align_name_text">Umberllas
+                                                            </div>
+                                                            <div class="align_name_subtext">
+                                                                <div class="align_name_subText_align">Big Savings
+                                                                </div>
+                                                            </div>
+                                                        </div>
+                                                    </div>
+                                                </div>
+                                                <div class="seperate_item_list">
+                                                    <div class="seperate_item_list_align">
+                                                        <div class="align_name_img_flex">
+                                                            <img src="https://rukminim2.flixcart.com/image/210/210/xif0q/torch/7/h/l/10-1-led-flashlight-with-magnets-hammer-with-4-in-1-option-sebon-original-imahczfsajzzrhzg.jpeg?q=80"
+                                                                width="141px" height="141px" alt="Image"
+                                                                class="align_name_img">
+                                                        </div>
+                                                        <div class="align_name">
+                                                            <div class="align_name_text">Torches
+                                                            </div>
+                                                            <div class="align_name_subtext">
+                                                                <div class="align_name_subText_align">Min. 50%
+                                                                    Off</div>
+                                                            </div>
+                                                        </div>
+                                                    </div>
+                                                </div>
+                                                <div class="seperate_item_list">
+                                                    <div class="seperate_item_list_align">
+                                                        <div class="align_name_img_flex">
+                                                            <img src="https://rukminim2.flixcart.com/image/210/210/xif0q/wall-clock/a/a/w/-original-imahehwja7hgmg6h.jpeg?q=80"
+                                                                width="141px" height="141px" alt="Image"
+                                                                class="align_name_img">
+                                                        </div>
+                                                        <div class="align_name">
+                                                            <div class="align_name_text">Wall Clocks
+                                                            </div>
+                                                            <div class="align_name_subtext">
+                                                                <div class="align_name_subText_align">Min. 50% Off
+                                                                </div>
+                                                            </div>
+                                                        </div>
+                                                    </div>
+                                                </div>
+                                            </div>
+                                        </div>
+                                    </div>
+                                </div>
+                                <div class="seperate_items">
+                                    <div class="seperate_items1">
+                                        <div class="seperate_items_header">
+                                            <div class="seperate_items_name">
+                                                Hair & Skin Care for Monsoon</div>
+                                            <div class="seperate_icon_div">
+                                                <div class="seperate_icon">
+                                                    <svg width="16" height="16" fill="none" viewBox="0 0 17 17"
+                                                        style="margin: 4px;">
+                                                        <path d="m6.627 3.749 5 5-5 5" stroke="#FFFFFF"
+                                                            stroke-width="1.2" stroke-linecap="round"
+                                                            stroke-linejoin="round"></path>
+                                                    </svg>
+                                                </div>
+                                            </div>
+                                        </div>
+
+                                        <div class="seperate_items_content">
+                                            <div class="seperate_content_item1">
+                                                <div class="seperate_item_list">
+                                                    <div class="seperate_item_list_align">
+                                                        <div class="align_name_img_flex">
+                                                            <img src="https://rukminim2.flixcart.com/image/210/210/xif0q/hair-accessory/e/m/y/decorative-cute-mini-mix-designs-hair-clips-for-kid-s-girls-baby-original-imahbwexccysurzd.jpeg?q=80"
+                                                                width="141px" height="141px" alt="Image"
+                                                                class="align_name_img">
+                                                        </div>
+                                                        <div class="align_name">
+                                                            <div class="align_name_text">Hair Clips
+                                                            </div>
+                                                            <div class="align_name_subtext">
+                                                                <div class="align_name_subText_align">Min. 50%
+                                                                    Off</div>
+                                                            </div>
+                                                        </div>
+                                                    </div>
+                                                </div>
+                                                <div class="seperate_item_list">
+                                                    <div class="seperate_item_list_align">
+                                                        <div class="align_name_img_flex">
+                                                            <img src="https://rukminim2.flixcart.com/image/210/210/xif0q/hair-accessory/u/9/q/4pcs-brown-infinity-hair-claw-clip-t-shape-hair-clutcher-for-original-imaha6b5d9eqfqfr.jpeg?q=80"
+                                                                width="141px" height="141px" alt="Image"
+                                                                class="align_name_img">
+                                                        </div>
+                                                        <div class="align_name">
+                                                            <div class="align_name_text">Hair Claw
+                                                            </div>
+                                                            <div class="align_name_subtext">
+                                                                <div class="align_name_subText_align">Min. 50%
+                                                                    Off</div>
+                                                            </div>
+                                                        </div>
+                                                    </div>
+                                                </div>
+                                                <div class="seperate_item_list">
+                                                    <div class="seperate_item_list_align">
+                                                        <div class="align_name_img_flex">
+                                                            <img src="https://rukminim2.flixcart.com/image/210/210/xif0q/hair-accessory/s/e/i/03-pcs-new-design-hair-bands-for-girls-and-women-3-03-pcs-new-original-imah8ggnqafrbydz.jpeg?q=80"
+                                                                width="141px" height="141px" alt="Image"
+                                                                class="align_name_img">
+                                                        </div>
+                                                        <div class="align_name">
+                                                            <div class="align_name_text">Hair Band
+                                                            </div>
+                                                            <div class="align_name_subtext">
+                                                                <div class="align_name_subText_align">Min. 50%
+                                                                    Off</div>
+                                                            </div>
+                                                        </div>
+                                                    </div>
+                                                </div>
+                                                <div class="seperate_item_list">
+                                                    <div class="seperate_item_list_align">
+                                                        <div class="align_name_img_flex">
+                                                            <img src="https://rukminim2.flixcart.com/image/210/210/xif0q/face-wash/p/h/t/-original-imahe6gfz3hkqjxh.jpeg?q=80"
+                                                                width="141px" height="141px" alt="Image"
+                                                                class="align_name_img">
+                                                        </div>
+                                                        <div class="align_name">
+                                                            <div class="align_name_text">Face Wash
+                                                            </div>
+                                                            <div class="align_name_subtext">
+                                                                <div class="align_name_subText_align">Min. 50%
+                                                                    Off</div>
+                                                            </div>
+                                                        </div>
+                                                    </div>
+                                                </div>
+                                            </div>
+                                        </div>
+                                    </div>
+                                </div>
+                                <div class="seperate_items">
+                                    <div class="seperate_items1">
+                                        <div class="seperate_items_header">
+                                            <div class="seperate_items_name">
+                                                Ganesh Chaturthi Specials</div>
+                                            <div class="seperate_icon_div">
+                                                <div class="seperate_icon">
+                                                    <svg width="16" height="16" fill="none" viewBox="0 0 17 17"
+                                                        style="margin: 4px;">
+                                                        <path d="m6.627 3.749 5 5-5 5" stroke="#FFFFFF"
+                                                            stroke-width="1.2" stroke-linecap="round"
+                                                            stroke-linejoin="round"></path>
+                                                    </svg>
+                                                </div>
+                                            </div>
+                                        </div>
+
+                                        <div class="seperate_items_content">
+                                            <div class="seperate_content_item1">
+                                                <div class="seperate_item_list">
+                                                    <div class="seperate_item_list_align">
+                                                        <div class="align_name_img_flex">
+                                                            <img src="https://rukminim2.flixcart.com/image/210/210/xif0q/jacket/n/d/o/xl-1-no-jkt1-vebnor-original-imahcv4shasxgcug.jpeg?q=80"
+                                                                width="141px" height="141px" alt="Image"
+                                                                class="align_name_img">
+                                                        </div>
+                                                        <div class="align_name">
+                                                            <div class="align_name_text">Men's Jackets
+                                                            </div>
+                                                            <div class="align_name_subtext">
+                                                                <div class="align_name_subText_align">Most-loved
+                                                                </div>
+                                                            </div>
+                                                        </div>
+                                                    </div>
+                                                </div>
+                                                <div class="seperate_item_list">
+                                                    <div class="seperate_item_list_align">
+                                                        <div class="align_name_img_flex">
+                                                            <img src="https://rukminim2.flixcart.com/image/210/210/xif0q/watch/r/f/q/1-1221-rls-boys-girls-original-imahffhf2f7f4hzg.jpeg?q=80"
+                                                                width="141px" height="141px" alt="Image"
+                                                                class="align_name_img">
+                                                        </div>
+                                                        <div class="align_name">
+                                                            <div class="align_name_text">Wrist Watches
+                                                            </div>
+                                                            <div class="align_name_subtext">
+                                                                <div class="align_name_subText_align">Min. 90%
+                                                                    Off
+                                                                </div>
+                                                            </div>
+                                                        </div>
+                                                    </div>
+                                                </div>
+                                                <div class="seperate_item_list">
+                                                    <div class="seperate_item_list_align">
+                                                        <div class="align_name_img_flex">
+                                                            <img src="https://rukminim2.flixcart.com/image/210/210/xif0q/slipper-flip-flop/g/e/h/7-pogo-375bk-375gr-375mrn-375gry-footup-black-green-maroon-grey-original-imahawv2dnzuswar.jpeg?q=80"
+                                                                width="141px" height="141px" alt="Image"
+                                                                class="align_name_img">
+                                                        </div>
+                                                        <div class="align_name">
+                                                            <div class="align_name_text">Men’s Slippers & Flip Flops
+                                                            </div>
+                                                            <div class="align_name_subtext">
+                                                                <div class="align_name_subText_align">Min. 70%
+                                                                    Off</div>
+                                                            </div>
+                                                        </div>
+                                                    </div>
+                                                </div>
+                                                <div class="seperate_item_list">
+                                                    <div class="seperate_item_list_align">
+                                                        <div class="align_name_img_flex">
+                                                            <img src="https://rukminim2.flixcart.com/image/210/210/xif0q/kids-dress/s/2/n/0-6-months-defs01-druzzee-original-imah9peqwtzh3dfb.jpeg?q=80"
+                                                                width="141px" height="141px" alt="Image"
+                                                                class="align_name_img">
+                                                        </div>
+                                                        <div class="align_name">
+                                                            <div class="align_name_text">Kid's Dresses
+                                                            </div>
+                                                            <div class="align_name_subtext">
+                                                                <div class="align_name_subText_align">Top Collection
+                                                                </div>
+                                                            </div>
+                                                        </div>
+                                                    </div>
+                                                </div>
+                                            </div>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </main>
+
+    <footer>
+        <div class="footer_align">
+            <div class="width">
+                <div>
+                    <div class="foot_grid">
+                        <div>
+                            <div class="foot_heading">ABOUT</div>
+                            <a href="Home-page.html" target="_self" rel="noopener noreferrer" class="foot_link">Contact
+                                Us</a>
+                            <a href="Home-page.html" target="_self" rel="noopener noreferrer" class="foot_link">About
+                                Us</a>
+                            <a href="Home-page.html" target="_self" rel="noopener noreferrer"
+                                class="foot_link">Careers</a>
+                            <a href="Home-page.html" target="_self" rel="noopener noreferrer" class="foot_link">Flipkart
+                                Stories</a>
+                            <a href="Home-page.html" target="_self" rel="noopener noreferrer"
+                                class="foot_link">Press</a>
+                            <a href="Home-page.html" target="_self" rel="noopener noreferrer"
+                                class="foot_link">Corporate
+                                Information</a>
+                        </div>
+                        <div>
+                            <div class="foot_heading">GROUP COMPANIES</div>
+                            <a href="Home-page.html" target="_self" rel="noopener noreferrer"
+                                class="foot_link">Myntra</a>
+                            <a href="Home-page.html" target="_self" rel="noopener noreferrer"
+                                class="foot_link">Cleartrip</a>
+                            <a href="Home-page.html" target="_self" rel="noopener noreferrer"
+                                class="foot_link">Shopsy</a>
+                        </div>
+                        <div>
+                            <div class="foot_heading">HELP</div>
+                            <a href="Home-page.html" target="_self" rel="noopener noreferrer"
+                                class="foot_link">Payments</a>
+                            <a href="Home-page.html" target="_self" rel="noopener noreferrer"
+                                class="foot_link">Shipping</a>
+                            <a href="Home-page.html" target="_self" rel="noopener noreferrer"
+                                class="foot_link">Cancellation & Returns</a>
+                            <a href="Home-page.html" target="_self" rel="noopener noreferrer" class="foot_link">FAQ</a>
+                        </div>
+                        <div>
+                            <div class="foot_heading">CONSUMER POLICY</div>
+                            <a href="Home-page.html" target="_self" rel="noopener noreferrer"
+                                class="foot_link">Cancellation & Returns</a>
+                            <a href="Home-page.html" target="_self" rel="noopener noreferrer" class="foot_link">Terms Of
+                                Us</a>
+                            <a href="Home-page.html" target="_self" rel="noopener noreferrer"
+                                class="foot_link">CareersSecurity</a>
+                            <a href="Home-page.html" target="_self" rel="noopener noreferrer"
+                                class="foot_link">Privacy</a>
+                            <a href="Home-page.html" target="_self" rel="noopener noreferrer"
+                                class="foot_link">Sitemap</a>
+                            <a href="Home-page.html" target="_self" rel="noopener noreferrer"
+                                class="foot_link">Grievance Redressal</a>
+                            <a href="Home-page.html" target="_self" rel="noopener noreferrer" class="foot_link">EPR
+                                Compliance</a>
+                        </div>
+                        <div class="foot_margin_left">
+                            <div class="foot_heading">Mail Us:</div>
+                            <p class="foot_address">Flipkart Internet Private Limited, </p>
+                            <p class="foot_address"> Buildings Alyssa, Begonia & </p>
+                            <p class="foot_address"> Clove Embassy Tech Village, </p>
+                            <p class="foot_address"> Outer Ring Road, Devarabeesanahalli Village, </p>
+                            <p class="foot_address"> Bengaluru, 560103, </p>
+                            <p class="foot_address"> Karnataka, India</p>
+                            <div class="foot_margin">
+                                <div class="foot_heading">Social:</div>
+                                <div class="foot_social">
+                                    <img src="data:image/svg+xml;base64,PHN2ZyB3aWR0aD0iMjUiIGhlaWdodD0iMjQiIHZpZXdCb3g9IjAgMCAyNSAyNCIgZmlsbD0ibm9uZSIgeG1sbnM9Imh0dHA6Ly93d3cudzMub3JnLzIwMDAvc3ZnIj4KPHBhdGggZD0iTTEyLjkzMzEgMjFDMTcuOTAzNyAyMSAyMS45MzMxIDE2Ljk3MDYgMjEuOTMzMSAxMkMyMS45MzMxIDcuMDI5NDQgMTcuOTAzNyAzIDEyLjkzMzEgM0M3Ljk2MjU0IDMgMy45MzMxMSA3LjAyOTQ0IDMuOTMzMTEgMTJDMy45MzMxMSAxNi45NzA2IDcuOTYyNTQgMjEgMTIuOTMzMSAyMVoiIHN0cm9rZT0id2hpdGUiIHN0cm9rZS13aWR0aD0iMS41IiBzdHJva2UtbGluZWNhcD0icm91bmQiIHN0cm9rZS1saW5lam9pbj0icm91bmQiLz4KPHBhdGggZD0iTTE2LjY4MzEgOC4yNUgxNS4xODMxQzE0LjU4NjQgOC4yNSAxNC4wMTQxIDguNDg3MDUgMTMuNTkyMSA4LjkwOTAxQzEzLjE3MDIgOS4zMzA5NyAxMi45MzMxIDkuOTAzMjYgMTIuOTMzMSAxMC41VjIxIiBzdHJva2U9IndoaXRlIiBzdHJva2Utd2lkdGg9IjEuNSIgc3Ryb2tlLWxpbmVjYXA9InJvdW5kIiBzdHJva2UtbGluZWpvaW49InJvdW5kIi8+CjxwYXRoIGQ9Ik05LjkzMzExIDEzLjVIMTUuOTMzMSIgc3Ryb2tlPSJ3aGl0ZSIgc3Ryb2tlLXdpZHRoPSIxLjUiIHN0cm9rZS1saW5lY2FwPSJyb3VuZCIgc3Ryb2tlLWxpbmVqb2luPSJyb3VuZCIvPgo8L3N2Zz4K"
+                                        alt="Facebook" width="24" height="24">
+                                    <img src="data:image/svg+xml;base64,PHN2ZyB3aWR0aD0iMjQiIGhlaWdodD0iMjQiIHZpZXdCb3g9IjAgMCAyNCAyNCIgZmlsbD0ibm9uZSIgeG1sbnM9Imh0dHA6Ly93d3cudzMub3JnLzIwMDAvc3ZnIj4KPGcgY2xpcC1wYXRoPSJ1cmwoI2NsaXAwXzE4M18yMCkiPgo8cGF0aCBkPSJNMTMuNTQzNiAxMC42MTc5TDIwLjA5NzEgM0gxOC41NDQxTDEyLjg1MzcgOS42MTQ0OEw4LjMwODg3IDNIMy4wNjY4OUw5LjkzOTY0IDEzLjAwMjNMMy4wNjY4OSAyMC45OTA4SDQuNjE5OTRMMTAuNjI5MSAxNC4wMDU2TDE1LjQyODggMjAuOTkwOEgyMC42NzA4TDEzLjU0MzIgMTAuNjE3OUgxMy41NDM2Wk0xMS40MTY1IDEzLjA5MDRMMTAuNzIwMiAxMi4wOTQ0TDUuMTc5NTMgNC4xNjkxMUg3LjU2NDkxTDEyLjAzNjMgMTAuNTY1MUwxMi43MzI2IDExLjU2MTFMMTguNTQ0OCAxOS44NzQ4SDE2LjE1OTVMMTEuNDE2NSAxMy4wOTA4VjEzLjA5MDRaIiBmaWxsPSJ3aGl0ZSIvPgo8L2c+CjxkZWZzPgo8Y2xpcFBhdGggaWQ9ImNsaXAwXzE4M18yMCI+CjxyZWN0IHg9IjMuMDY2ODkiIHk9IjMiIHdpZHRoPSIxNy42MDM5IiBoZWlnaHQ9IjE4IiByeD0iMC4yIiBmaWxsPSJ3aGl0ZSIvPgo8L2NsaXBQYXRoPgo8L2RlZnM+Cjwvc3ZnPgo="
+                                        alt="Twitter" width="24" height="24">
+                                    <img src="https://static-assets-web.flixcart.com/batman-returns/batman-returns/p/images/YoutubeLogo-8425c4.svg"
+                                        alt="YouTube" width="24" height="24">
+                                    <img src="https://static-assets-web.flixcart.com/batman-returns/batman-returns/p/images/InstagramLogo-43f906.svg"
+                                        alt="Instagram" width="20" height="20">
+                                </div>
+                            </div>
+                        </div>
+                        <div class="foot_heading">
+                            <div>Registered Office Address:</div>
+                            <p class="foot_address">Flipkart Internet Private Limited, </p>
+                            <p class="foot_address"> Buildings Alyssa, Begonia & </p>
+                            <p class="foot_address"> Clove Embassy Tech Village, </p>
+                            <p class="foot_address"> Outer Ring Road, Devarabeesanahalli Village, </p>
+                            <p class="foot_address"> Bengaluru, 560103, </p>
+                            <p class="foot_address"> Karnataka, India</p>
+                            <p class="foot_address"> CIN : U51109KA2012PTC066107</p>
+                            <p class="foot_address"> Telephone : <a href="tel:044-45614700" class="a_tel">
+                                    044-45614700</a> / <a href="tel:044-67415800" class="a_tel">044-67415800</a></p>
+                        </div>
+                    </div>
+                    <div class="foot_items">
+                        <div class="foot_item_flex">
+                            <img src="https://static-assets-web.flixcart.com/batman-returns/batman-returns/p/images/sell-image-9de8ef.svg"
+                                alt="Become a Seller" width="13" height="12">
+                            <span class="white_color">Become a Seller</span>
+                        </div>
+                        <div class="foot_item_flex">
+                            <img src="https://static-assets-web.flixcart.com/batman-returns/batman-returns/p/images/advertise-image-866c0b.svg"
+                                alt="Advertise" width="14" height="14">
+                            <span class="white_color">Advertise</span>
+                        </div>
+                        <div class="foot_item_flex">
+                            <img src="https://static-assets-web.flixcart.com/batman-returns/batman-returns/p/images/gift-cards-image-d7ff24.svg"
+                                alt="Gift Cards" width="13" height="13">
+                            <span class="white_color">Gift Cards</span>
+                        </div>
+                        <div class="foot_item_flex">
+                            <img src="https://static-assets-web.flixcart.com/batman-returns/batman-returns/p/images/help-centre-image-c4ace8.svg"
+                                alt="Help Center" width="13" height="13">
+                            <span class="white_color">Help Center</span>
+                        </div>
+                        <div class="white_color">© 2007-<!-- -->2025<!-- --> <span>Flipkart.com</span>
+                        </div>
+                        <img src="https://static-assets-web.flixcart.com/batman-returns/batman-returns/p/images/payment-method-c454fb.svg"
+                            alt="Payment methods">
+                    </div>
+                </div>
+            </div>
+        </div>
+    </footer>
+    <script src="./Home-page.js"></script>
+</body>
+
+</html>
